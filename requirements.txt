@@ -239,7 +239,7 @@ mesop==1.3.5
     # via genmedia-creative-studio
 moviepy==2.2.1
     # via genmedia-creative-studio
-msgpack==1.2.2
+msgpack==1.2.3
     # via
     #   cachecontrol
     #   librosa
@@ -273,7 +273,7 @@ numpy==2.5.3
     #   tifffile
 opencv-python==5.0.0.93
     # via genmedia-creative-studio
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   genmedia-creative-studio
     #   google-api-core
@@ -352,7 +352,7 @@ ptyprocess==0.7.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via pexpect
 pure-eval==0.2.3
     # via stack-data
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth

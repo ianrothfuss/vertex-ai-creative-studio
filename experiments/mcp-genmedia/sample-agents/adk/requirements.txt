@@ -275,7 +275,7 @@ multidict==7.1.0
     #   adk-genmedia-agent
     #   aiohttp
     #   yarl
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   adk-genmedia-agent
     #   fastapi
@@ -406,7 +406,7 @@ protobuf==6.33.6
     #   grpcio-status
     #   opentelemetry-proto
     #   proto-plus
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
